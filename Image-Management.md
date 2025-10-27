@@ -130,7 +130,7 @@ root@rdkb-arm:/tmp# cat /boot/rdkb/rdkb-generic-broadband-image_rdkb-2025q1-kirk
 
 ***Example of bootloader menu***
 
-![image](https://github.com/user-attachments/assets/684be728-609c-4a00-ac3c-80cbdd63ccca)
+<img width="661" height="418" alt="451742490-684be728-609c-4a00-ac3c-80cbdd63ccca" src="https://github.com/user-attachments/assets/8eea905d-f8fa-4a65-807b-5207ab33ac25" />
 
 In the future, it is intended that the menu functions in systemd-boot can be bypassed using EFI variables.
 
