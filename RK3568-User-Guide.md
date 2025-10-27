@@ -2,10 +2,9 @@ The Rockchip RK3568 is a Tier 2 experimental target.
 
 The current reference board is the MYIR [MYD-LR3568](https://en.myir.cn/RK3568/148.html). ([\[alternative link\]](https://mou.sr/43ZolND))
 
+<img alt="MYD-LR3568 overview-top" src="https://github.com/user-attachments/assets/749cd368-11ac-4682-8e85-08b465ad3e15" />
 
-<img width="1123" height="794" alt="MYD-LR3568 overview-top" src="https://github.com/user-attachments/assets/749cd368-11ac-4682-8e85-08b465ad3e15" />
-
-<img width="1123" height="794" alt="MYD-LR3568 overview-bottom" src="https://github.com/user-attachments/assets/db7efe42-172e-426f-a89d-4fd0c6010f7e" />
+<img alt="MYD-LR3568 overview-bottom" src="https://github.com/user-attachments/assets/db7efe42-172e-426f-a89d-4fd0c6010f7e" />
 
 ## Requirements
 
