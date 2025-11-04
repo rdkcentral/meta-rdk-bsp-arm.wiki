@@ -2,6 +2,14 @@ The best distribution to use for compiling meta-rdk-bsp-arm is **Debian 12**.
 
 You may experience issues related to AppArmor when using recent versions of Ubuntu (such as 24.04), even if you are using a different distribution under a container.
 
+This is one example of an AppArmor related issue:
+```
+Traceback (most recent call last):
+  File "/build/openembedded-core/bitbake/bin/bitbake-worker", line 268, in child
+    bb.utils.disable_network(uid, gid)
+  File "/build/openembedded-core/bitbake/lib/bb/utils.py", line 1653, in disable_network
+```
+
 Please see the following articles for more information and potential workarounds:
 
 * [Workaround for uid_map error on Ubuntu 24.04](https://lists.yoctoproject.org/g/yocto/topic/workaround_for_uid_map_error/106192359)
