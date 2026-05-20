@@ -33,9 +33,9 @@ See the [Incus manual](https://linuxcontainers.org/incus/docs/main/howto/import_
 
 Tips:
 - Answer **no** to the question ```Does the VM support UEFI Secure Boot? [default=yes]```
-- Change the instance network to `router2client` (as we created above). 
+- Change the instance network to `bng2cpe` (as we created above). 
 
-    We will add the upstream/WAN interface after importing the image
+    We will add the LAN side interface after importing the image
 
 ```
 $ ./bin.linux.incus-migrate.aarch64
@@ -81,7 +81,6 @@ Instance to be created:
   Source: /home/debian/rdk-incus/rdk-generic-broadband-image-armefi64-rdk-broadband.wic.qcow2
   Source format: qcow2
   Config:
-    "": ""
     security.secureboot: "false"
 
 Additional overrides can be applied at this stage:
@@ -94,7 +93,7 @@ Additional overrides can be applied at this stage:
 7) Change additional disk storage pool
 
 Please pick one of the options above [default=1]: 5
-Please specify the network to use for the instance: router2client
+Please specify the network to use for the instance: bng2cpe
 
 Instance to be created:
   Name: rdkb-incus
@@ -102,7 +101,7 @@ Instance to be created:
   Type: virtual-machine
   Source: /home/debian/rdk-incus/rdk-generic-broadband-image-armefi64-rdk-broadband.wic.qcow2
   Source format: qcow2
-  Network name: router2client
+  Network name: bng2cpe
   Config:
     security.secureboot: "false"
 
@@ -151,4 +150,17 @@ Generated on Sat May 02  00:39:26 UTC 2026
 
 TODO
 
+## Troubleshooting and debugging
+
+### Adding an accessible serial tty
+Due to limitations with QEMU on arm64, Incus is unable to provide an interactive console via `incus console` for Arm64 virtual machine instances.
+
+If the Incus agent fails to start, or you do not reach that point in the boot process, you can add a second serial console to the virtual machine which can be accessed locally via telnet:
+
+The virtual machine instance must be stopped before adding extra configuration options
+```
+incus config set rdkb-incus raw.qemu="-chardev socket,host=localhost,port=4444,server=on,telnet=on,wait=no,id=ttyS0 -device pci-serial,chardev=ttyS0"
+incus start rdkb-incus
+telnet localhost 4444
+```
 
