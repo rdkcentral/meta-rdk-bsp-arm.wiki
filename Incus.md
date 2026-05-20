@@ -24,6 +24,8 @@ incus network create router2client --type=bridge ipv4.address=none ipv6.address=
 incus network create bng2cpe --type=bridge ipv4.address=none ipv6.address=none
 ```
 
+For simple testing, you can create just router2client and use the Incus default bridge (`incusbr0`).
+
 ## Importing RDK-B image into Incus environment
 ### Using `incus-migrate`
 
@@ -33,9 +35,9 @@ See the [Incus manual](https://linuxcontainers.org/incus/docs/main/howto/import_
 
 Tips:
 - Answer **no** to the question ```Does the VM support UEFI Secure Boot? [default=yes]```
-- Change the instance network to `bng2cpe` (as we created above). 
+- To use our own upstream network environment, change the instance network to `bng2cpe` (as we created above). 
 
-    We will add the LAN side interface after importing the image
+We will add the LAN side interface after importing the image, so that it will be created as the 2nd Ethernet interface.
 
 ```
 $ ./bin.linux.incus-migrate.aarch64
