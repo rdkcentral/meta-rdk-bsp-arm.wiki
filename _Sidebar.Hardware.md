@@ -4,6 +4,7 @@
 * [Hardware Support Table](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/Hardware-Support-Table)
 * [Image Management](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/Image-Management)
 * [Reference Build Environment](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/Reference-Build-Enviroment)
+* [Cellular Modem User Guide](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/Cellular-Modem-user-guide)
 
 ### Hardware User Guide
 * [Ten64](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/Ten64-User-Guide)
