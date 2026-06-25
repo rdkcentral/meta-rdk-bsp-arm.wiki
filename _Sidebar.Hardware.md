@@ -12,4 +12,4 @@
 * [RK3568](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/RK3568-User-Guide)
 
 ### SystemReadyArm strategy
-* [Arm SystemReady Principles for RDK-B](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/strategy)
+* [Arm SystemReady Principles for RDK-B](https://github.com/rdkcentral/meta-rdk-bsp-arm/wiki/SystemReadyArm-strategy)
