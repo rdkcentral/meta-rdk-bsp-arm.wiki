@@ -263,133 +263,104 @@ rdk-generic-broadband-image-armefi64-rdk-broadband.tar.gz
 ```
 
 ---
-
 # Requirements from SoC Vendors
 
-## Artifacts
+## Required Deliverables
 
 ### Firmware
 
-* SystemReady / EBBR compliant firmware
-* UEFI firmware image
-* TF-A
-* U-Boot
-* Secure Boot support (when available)
+- SystemReady / EBBR compliant firmware
+- UEFI firmware image
+- Trusted Firmware-A (TF-A)
+- U-Boot (or equivalent bootloader)
+- Secure Boot support (when available)
 
 ### Hardware Description
 
-* Device Tree source files
-* Device Tree include files
-* Compiled DTBs
-* Device Tree bindings
+- Device Tree source files (`.dts`)
+- Device Tree include files (`.dtsi`)
+- Compiled Device Tree Blobs (`.dtb`)
+- Device Tree bindings
+- Documentation of supported board variants
 
 ### Linux Enablement
 
-* Supported upstream kernel version
-* Kernel configuration fragments
-* Required platform patches
-* Vendor drivers
-* Peripheral firmware
-
-  * Wi-Fi
-  * Bluetooth
-  * GPU
-  * DSP
-  * NPU
-  * Ethernet PHY
+- Supported upstream Linux kernel version
+- Kernel configuration fragments
+- Required platform patches
+- Vendor drivers
+- Peripheral firmware, including:
+  - Wi-Fi
+  - Bluetooth
+  - GPU
+  - DSP
+  - NPU
+  - Ethernet PHY
 
 ### Board Assets
 
-* Flashing tools
-* Firmware update packages
-* Recovery procedures
-* Storage layout documentation
+- Flashing tools
+- Firmware update packages
+- Recovery procedures
+- Storage layout documentation
 
-## Documentation Required from SoC Vendors
+---
 
-To integrate a new Arm SystemReady platform into **meta-rdk-bsp-arm**, SoC vendors are expected to provide comprehensive technical documentation describing the platform architecture, firmware implementation, Linux enablement, and security model.
+## Documentation
 
 ### Boot Architecture
 
-Provide a complete description of the platform boot architecture, including:
-
-- Boot chain from Boot ROM to the operating system.
-- Firmware components involved in the boot process (e.g. TF-A, U-Boot, EDK II, OP-TEE).
-- Boot flow and execution stages.
-- Boot media and storage layout.
-- Where each firmware component is stored.
-- Firmware update mechanism.
-- Boot architecture diagrams, where available.
+- Boot chain description from Boot ROM to the operating system
+- Description of all firmware components (TF-A, U-Boot, EDK II, OP-TEE, etc.)
+- Firmware storage locations
+- Firmware update process
+- Boot architecture diagrams (recommended)
 
 ### UEFI Boot Behavior
 
-Describe the UEFI implementation, including:
-
-- BootOrder handling.
-- BootNext support.
-- Fallback boot behavior.
-- Supported boot devices.
-- EFI boot entries.
-- Boot manager implementation.
-- Any platform-specific behavior or limitations.
+- BootOrder implementation
+- BootNext support
+- Fallback boot behavior
+- EFI boot entries
+- Supported boot devices
+- Known platform-specific limitations
 
 ### Arm SystemReady Compliance
 
-Provide information regarding platform compliance with Arm SystemReady.
-
-Include:
-
-- SystemReady compliance level (IR, ES, SR, etc.).
-- EBBR capabilities.
-- BBSR capabilities.
-- Certification status.
-- Compliance reports or evidence.
-- Known deviations, limitations, or unsupported features.
+- SystemReady compliance level
+- EBBR capabilities
+- BBSR capabilities
+- Compliance evidence or certification reports
+- Known deviations or limitations
 
 ### Device Tree and Linux Support
 
-Provide documentation covering Linux enablement, including:
-
-- Supported Device Tree source files.
-- Supported board variants.
-- Required Linux kernel version.
-- Kernel configuration fragments.
-- Required kernel patches.
-- Upstream driver status.
-- Known missing functionality.
-- Platform-specific drivers.
-- Required firmware blobs.
+- Supported Device Tree files
+- Supported board variants
+- Required kernel version
+- Required kernel configuration
+- Upstream driver status
+- Known missing functionality
 
 ### Security
 
-Describe the platform security model, including:
-
-- Secure Boot implementation.
-- Key provisioning process.
-- Image signing requirements.
-- Firmware signing requirements.
-- Rollback protection mechanism.
-- Recovery model.
-- Firmware update authentication.
-- Trusted execution components (if applicable).
+- Secure Boot key provisioning process
+- Signing requirements for operating system images
+- Signing requirements for firmware images
+- Rollback protection model
+- Firmware update authentication model
+- Recovery model
 
 ### Integration Guidance
 
-Provide sufficient documentation to allow integration of a generic operating system image.
-
-This should include:
-
-- How to boot a generic EFI/SystemReady operating system.
-- How to integrate the platform with Yocto.
-- Guidance for other Linux distributions.
-- Required proprietary firmware packages or binary blobs.
-- Board setup instructions.
-- Flashing procedures.
-- Recovery procedures.
-- Reference board configuration.
-- Known issues and troubleshooting guidance.
----
-
+- How to boot a generic EFI/SystemReady operating system
+- How to integrate the platform with Yocto
+- Guidance for other Linux distributions
+- Required proprietary firmware blobs or packages
+- Reference board setup
+- Flashing procedures
+- Recovery procedures
+- Troubleshooting guide
 # Responsibilities
 
 ## SoC Vendor Responsibilities
