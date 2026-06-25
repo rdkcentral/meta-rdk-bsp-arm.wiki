@@ -27,12 +27,12 @@
 
 RDK is an open-source software platform used by major service providers including Comcast, Charter, Vodafone, and Deutsche Telekom.
 
-It provides a common software platform for:
+It provides a common middle-ware and service orchestration layer for customer premises equipment, enabling operators to manage, integrate, and evolve platform services consistently across device families.
 
-- RDK-B Broadband gateways
-- RDK-V Video platforms
+RDK provides a common software platform for:
 
-running on millions of deployed devices.
+- RDK-B broadband gateways
+- RDK-V video platforms
 
 ## RDK Management goals
 
