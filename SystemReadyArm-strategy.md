@@ -357,9 +357,9 @@ rdk-generic-broadband-image-armefi64-rdk-broadband.tar.gz
 - Flashing procedures
 - Recovery procedures
 - Troubleshooting guide
-# Responsibilities
+# Collaboration model
 
-## SoC Vendor Responsibilities
+## SoC Vendor proposed ownership
 
 * Deliver a SystemReady Device Tree compliant firmware stack.
 * Perform hardware bring-up.
@@ -368,7 +368,7 @@ rdk-generic-broadband-image-armefi64-rdk-broadband.tar.gz
 * Deliver validated Device Trees.
 * Maintain platform-specific drivers and firmware.
 
-## RDK Management Responsibilities
+## RDK Management proposed ownership
 
 * Maintain the reusable Yocto integration.
 * Provide machine configurations.
