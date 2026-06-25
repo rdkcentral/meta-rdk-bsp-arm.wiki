@@ -1,6 +1,3 @@
-# Arm SystemReady Principles for RDK-B
-
-> Strategy for reference platform onboarding using Arm SystemReady.
 
 **Author:** Jose Diaz Martinez  
 **Role:** Lead Architect, RDK Management
