@@ -420,6 +420,14 @@ rdk-generic-broadband-image-armefi64-rdk-broadband.tar.gz
 * Supply unavoidable vendor patches.
 * Validate the platform against the agreed kernel baseline.
 
+## Arm
+
+- Provide guidance on the recommended use of `meta-arm`, `generic-arm64`, and SystemReady-related Yocto support.
+- Help identify gaps between the upstream Arm Yocto ecosystem and broadband gateway requirements.
+- Clarify SystemReady, EBBR, and BBSR expectations for broadband-oriented platforms.
+- Support alignment between `meta-rdk-bsp-arm` and the upstream ArmSystemReady ecosystem.
+- Advise on what should remain RDK-specific and what could be aligned or contributed upstream.
+- Provide feedback on platform compliance evidence, known deviations, and integration limitations.
 ---
 
 # Objective
