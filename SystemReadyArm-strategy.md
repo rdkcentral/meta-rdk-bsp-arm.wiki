@@ -103,7 +103,7 @@ As a consequence every new SoC requires custom work across:
 
 ### Firmware and Hardware Responsibilities
 
-The firmware shall provide a standard firmware-to-operating-system contract based on Arm SystemReady and EBBR.
+The firmware shall provide a standard firmware-to-operating-system contract aligned with Arm SystemReady, including the required EBBR-based UEFI boot behavior.
 
 The firmware is responsible for:
 
@@ -152,7 +152,7 @@ The OS expects that:
 As a consequence:
 
 * The operating system image does **not** require board-specific boot paths.
-* The same RDK-B image can execute on multiple Arm SystemReady platforms, provided the required kernel drivers and Device Tree bindings are available.
+* The same RDK-B image can execute on multiple ArmSystemReady platforms, provided the required kernel drivers and Device Tree bindings are available.
 
 ---
 
@@ -195,12 +195,17 @@ https://github.com/rdkcentral/meta-rdk-bsp-arm
 * Provides greater implementation flexibility
 * Reduces dependency-alignment effort
 
-### Long-term Strategy
+### Long-term Layering Strategy
 
-Gradually migrate toward:
+The long-term goal is to align `meta-rdk-bsp-arm` with the upstream Arm SystemReady Yocto ecosystem.
 
-* `meta-arm-systemready`
-* `generic-arm64`
+Where possible, `meta-rdk-bsp-arm` should build on top of the Arm-provided Yocto support, especially:
+
+- `meta-arm`
+- `generic-arm64` / `genericarm64`
+- SystemReady-related support available in the `meta-arm` repository
+
+In this model, `meta-rdk-bsp-arm` focuses on the RDK-B-specific integration, while the upstream Arm layers provide the generic Arm64 and SystemReady foundation.
 
 ### Scope
 
@@ -377,6 +382,24 @@ rdk-generic-broadband-image-armefi64-rdk-broadband.tar.gz
 * Maintain a common upgrade strategy.
 * Provide validation and lifecycle management across supported platforms.
 
+## Arm current ownership
+
+- Define and maintain the Arm SystemReady specifications.
+- Define the EBBR and BBSR compliance requirements.
+- Maintain the Base System Architecture (BSA) specifications.
+- Provide reference firmware implementations and tooling where applicable.
+- Define and evolve the firmware-to-operating-system contract.
+- Operate the SystemReady compliance and certification program.
+
+## Arm proposed contribution
+
+- Provide guidance on the recommended use of `meta-arm`, `generic-arm64`, and SystemReady-related Yocto support.
+- Help us to identify gaps between the upstream Arm Yocto ecosystem and broadband gateway requirements.
+- Review the `meta-rdk-bsp-arm` layering strategy and suggest alignment points with upstream Arm layers.
+- Support technical sync-ups to discuss missing functionality, integration blockers, and possible upstream improvements.
+- Advise on SystemReady, EBBR, BBSR, and firmware-to-OS contract interpretation.
+- Help define what should remain RDK-specific and what could be contributed or aligned upstream.
+- Provide feedback on how `meta-arm` could better support broadband-oriented use cases.
 ---
 
 # Final Goal
