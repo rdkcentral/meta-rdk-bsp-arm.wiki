@@ -67,5 +67,5 @@ You can also [manually install](https://github.com/rdkcentral/meta-rdk-bsp-arm/w
 Once you have RDK-B running on your Raspberry Pi, you can upgrade using "generic" system rootfs (`.tar.gz`) file.
 
 ```
-/lib/rdk/btrfs/btrfs-install-firmware.sh /tmp/rdk-generic-broadband-image-armefi64-rdk-broadband.tar.gz
+efi-image-manager import /tmp/rdk-generic-broadband-image-armefi64-rdk-broadband.tar.gz
 ```
