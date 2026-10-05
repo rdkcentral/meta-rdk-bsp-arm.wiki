@@ -7,7 +7,7 @@ Please see the [Raspberry Pi User Guide#Building](https://github.com/rdkcentral/
 This process is still useful if you only have a "generic" (armefi64-rdk-broadband) image or a non-RDK-B image
 which doesn't incorporate the Raspberry Pi firmware files.
 
-Some CI builds (e.g traverse.com.au) of this repository produce a "rpi-boot-files.tar.xz" archive which can
+Some CI builds (e.g traverse.com.au) of this repository produce a `rpi-boot-files.tar.xz` archive which can
 be directly extracted onto the SD card `/boot` partition (the last step of this document).
 
 ## Downloading and copying Raspberry Pi firmware
