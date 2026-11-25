@@ -55,7 +55,7 @@ When there is an asterisk `*` marked in this column, it is planned to integrate 
 | Name and Image | SoC | Ethernet | WiFi | 4G/5G | Firmware Source |Support Level | Application Note |
 | ---------------|-----|----------|------|-------|-----------------|--------------|------------------|
 | qemu-system-aarch64 + U-Boot<br/> | Virtual | 3x1G | No | No | Meta-layer | Tier 1| [See "Direct QEMU Invocation" in meta layer README](https://github.com/rdkcentral/meta-rdk-bsp-arm?tab=readme-ov-file#method-2-direct-qemu-invocation) |
-| [Incus](https://linuxcontainers.org/incus/) (Virtual Machine Mode) | Virtual | 2x1G | No | No | Meta-layer | Tier-1 | Incus Agent will be automatically installed when run as a guest, to allow introspection of RDK-B VMs from the host |
+| [Incus](https://linuxcontainers.org/incus/) (Virtual Machine Mode) | Virtual | 2x1G | No | No | Platform | Tier-1 | Incus Agent will be automatically installed when run as a guest, to allow introspection of RDK-B VMs from the host |
 | [UTM](https://mac.getutm.app/)<br/>_macOS only_ | Apple M-series | Up to 3x1G | No | No | Platform | Tier 2| [utm-vm.md](https://github.com/rdkcentral/meta-rdk-bsp-arm/blob/develop/doc/virtualization/utm-vm.md) |
 | GNS3 | Virtual | Up to 3x1G | No | No | Meta-layer | Tier 2 | [gns3.md](https://github.com/rdkcentral/meta-rdk-bsp-arm/blob/develop/doc/virtualization/gns3.md) |
 | virt-manager | Virtual | Up to 3x1G | No | No | Platform | Tier 2 | * [Command line/virsh](https://github.com/rdkcentral/meta-rdk-bsp-arm/blob/develop/doc/virtualization/virt-manager.md)<br/>* [GUI](https://github.com/rdkcentral/meta-rdk-bsp-arm/blob/develop/doc/virtualization/virt-manager-gui-setup.pdf) |
