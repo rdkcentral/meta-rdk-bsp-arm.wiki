@@ -1,4 +1,4 @@
-The Rockchip RK3568 is a Tier 2 experimental target.
+The Rockchip RK3568 is a Tier 3 experimental target.
 
 The current reference board is the MYIR [MYD-LR3568](https://en.myir.cn/RK3568/148.html). ([\[alternative link\]](https://mou.sr/43ZolND))
 
@@ -31,7 +31,7 @@ This is the easiest method, but takes a lot longer as it builds a full Yocto ima
 ```
 $ mkdir rk3568-bringup
 $ export TOPDIR=$(pwd)
-$ git clone --branch myir-lr3568-bringup https://gitlab.traverse.com.au/rdk/meta-rockchip.git
+$ git clone --branch myir-lr3568-bringup https://gitlab.com/traversetech/rdk/meta-rockchip-myd-lr3568.git meta-rockchip
 $ git clone --branch=scarthgap https://git.yoctoproject.org/meta-arm
 $ git clone --branch=scarthgap https://git.yoctoproject.org/poky
 
